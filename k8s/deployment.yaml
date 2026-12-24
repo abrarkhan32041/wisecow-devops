@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: wisecow
-          image: abrarkhan32041/wisecow:latest
+          image: abrar32041/wisecow:latest
           imagePullPolicy: Always
           ports:
             - containerPort: 4499
